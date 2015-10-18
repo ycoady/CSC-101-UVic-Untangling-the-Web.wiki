@@ -1,6 +1,7 @@
-Welcome to the CSC-101-UVic-Untangling-the-Web wiki!
+#Welcome to the CSC-101-UVic-Untangling-the-Web wiki!
 
-#Our playlist on YouTube!  https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1
+##Our playlist on YouTube!  
+https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1
 
 
 What do we _really_ mean by "Hello World" these days?  
