@@ -1,7 +1,7 @@
 #Welcome to the CSC-101-UVic-Untangling-the-Web wiki!
 
 ##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
-
+This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
 ###[Video 1: "hello world" in HTML?](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 What do we _really_ mean by "Hello World" these days?  
