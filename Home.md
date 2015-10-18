@@ -55,6 +55,73 @@ Google Analytics allows you to set up simple A/B tests automatically!  The inter
 What servers are involved in loading a webpage (and why is it taking soooo long)? 
 
 Checking out the bottom lefthand corner of the browser window, you can see the servers you are accessing (and waiting for!)... :)  Accessing the SAME files locally versus going to servers for analytics and web content can be quite a different user experience!
+
+###[Video 10: Experiments in GA](https://youtu.be/nvK3BRQ8LBY?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do we configure GA (Google Analytics) to automatically track what we want?  
+
+Many ways to do A/B testing---here we can see how Google Analytics provides a straightforward interface for creating a new "experiment"!
+
+###[Video 11: Analytics and Graphs Everywhere!](https://youtu.be/cBlKR1tAlrY?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+What kinds of analytics are used for understanding collaborative processes?  
+
+When users all converge on a server, there is always the opportunity to collect and share data about what people are doing, and GitHub has some great examples of that! (sorry about the birds in the background!)...
+
+
+###[Video 12: GA code, html files, and Nitrous](https://youtu.be/mF1tANNIs3k?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How can we bring together analyzing web traffic (Google Analytics) and comparing different options (A/B testing) in a webpage that the world can see (on Nitrious.io)?  
+
+In A/B testing with Google Analytics (GA), the "original" gets an extra dose of GA code, in addition to the tracking code.  The variant just gets the tracking code.
+
+###[Video 13: We are Merging!](https://youtu.be/CbFuezKKlDM?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do changes get merged in collaborative coding environments?  
+
+When a group of people are all making changes to the same files, crazy things can happen!  Here we are "merging" (modifying the "master branch") the "pull" requests (the proposed changes) to our GitHub repo!
+
+###[Video 14: Our First Conflict!](https://youtu.be/ytOs5dWN57c?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+What is a "conflict"?  
+
+Sometimes pull requests cannot be merged without intervention!  Here, the conflict comes as a result of an attempt to merge a change that is out of date with the current master branch!
+
+
+###[Video 15: Git on Nitrous Server](https://youtu.be/bO5RP_bcBug?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do we keep the webserver code up to date with (in "sync") the main copy (the "master branch") in the repository?   
+
+Our webserver is running on Nitrous, and our master branch is there on GitHub... Here we show how "git" can be used in your Nitrous container to keep the two in sync!
+
+
+###[Video 16: Creating a Nodejs Container](https://youtu.be/vDKXmrwx-Og?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do we start to support functionality on the back-end?
+
+There would be many ways to configure a back-end. One way is to consider using JavaScript, meaning it is not just for front-end only!  Here we see how to create a new virtual container running Node.js, which can support functionality on the back-end as well (stay tuned!).
+
+
+###[Video 17: Installing MongoDB](https://youtu.be/f2oQtsfA7ro?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do we install more software on a virtual container?
+
+Again, a lot of different ways to do this, but this video shows one small example of installing a database (MongoDB) on a virtual container (Node.js on Nitrous.io) at the command line.  Stay tuned, we will use this later!
+
+###[Video 18: Installing Express](https://youtu.be/Of1FDB1AMb0?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do we install a little more of the MEAN stack on our virtual container?
+
+Now that we have MongoDB, and Node.js, we need Express!  This video demonstrates installing Express from the command line of our virtual container on Nitrous.io.  This time npm is used!
+
+
+###[Video 19: Data, Maps, and Zip files](https://youtu.be/MKn94The28o?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do I use Google Maps on a webpage, with a "marker" to show a specific location?
+
+This is a quick example of how to set things up!  The code is on our GitHub repo, and you can test it out locally on your own machine!
+
+
 ###[]()
 ###[]()
 ###[]()
