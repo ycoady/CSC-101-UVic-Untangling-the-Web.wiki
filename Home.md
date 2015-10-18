@@ -1,7 +1,6 @@
 #Welcome to the CSC-101-UVic-Untangling-the-Web wiki!
 
-##Our playlist on YouTube!  
-https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1
+##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
 
 ###[Video 1: "hello world" in HTML?](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
