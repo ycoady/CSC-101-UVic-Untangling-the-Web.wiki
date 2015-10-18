@@ -122,7 +122,21 @@ How do I use Google Maps on a webpage, with a "marker" to show a specific locati
 This is a quick example of how to set things up!  The code is on our GitHub repo, and you can test it out locally on your own machine!
 
 
-###[]()
-###[]()
-###[]()
-###[]()
+###[Video 20: Data, Charts, And Git](https://youtu.be/hNTVHGD_LJQ)
+
+How do I put charts and graphs on my webpage?  
+
+In this example, we use Chart.js with some JSON data to set up a simple bar chart.  This example is on our GitHub repo, and this video we show how to use an editor (Sublime in this case) and "git" to push some examples up to our repo!
+
+
+###[Video 21: Development Environment (Part 1)](https://youtu.be/g5fQ5q2eITA?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do I set up tools so that I can start to develop my own webpages locally on my machine?
+
+Here we see how to download a compressed archive (as a "zip" file) from GitHub and start to edit the code locally using an editor (Atom in this case)!
+
+###[Video 22: Development Environment (Part 2)](https://youtu.be/kyPnhvA7e-I?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
+
+How do I modify code downloaded as a "zip" file from GitHub?
+
+Workflow in our "Dev Environment": the editor (Atom in this case), a "repo" (code repository) unzipped from GitHub, and the subdirectories of code and images.  Note all changes are LOCAL unless you update the repo!
