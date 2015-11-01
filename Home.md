@@ -147,7 +147,7 @@ How do I use JSON from an API like FourSquare to plot things on a map?
 
 This sample rejigs the example from GMaps to plot events and nightlife in Victoria, using the data returned from a service like FourSquare.  There are ways to improve it, but it is start! :)
 
-###[Video 24: Debugging map of things to do around Victoria! (Part 2 of Victoria Map Example)] ()
+###[Video 24: Debugging map of things to do around Victoria! (Part 2 of Victoria Map Example)] (https://youtu.be/XD0gTL8jCY4)
 
 How do I debug errors in my JavaScript using Developer tools?
 
