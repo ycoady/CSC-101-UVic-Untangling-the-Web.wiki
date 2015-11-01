@@ -141,7 +141,7 @@ How do I modify code downloaded as a "zip" file from GitHub?
 
 Workflow in our "Dev Environment": the editor (Atom in this case), a "repo" (code repository) unzipped from GitHub, and the subdirectories of code and images.  Note all changes are LOCAL unless you update the repo!
 
-###[Video 23: Sample Map of Things around Victoria! (Part 1 of Victoria Map Example)](https://youtu.be/9TD2cGF8nmk)
+###[Video 23: Sample Map of Things around Victoria! (Part 1 of Victoria Map Example)](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
 How do I use JSON from an API like FourSquare to plot things on a map?
 
