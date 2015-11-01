@@ -154,7 +154,7 @@ How do I debug errors in my JavaScript using Developer tools?
 It can be tricky to debug JavaScript for sure!  One way to go is to open "Developer Tools" and look at any errors that get reported.  Typically, you will be able to even see the the file and line number, which is a good place to start!
 
 
-###[Video 25: Using "Alerts" for Debugging (Part 3 of Victoria Map Example)] ()
+###[Video 25: Using "Alerts" for Debugging (Part 3 of Victoria Map Example)] (https://youtu.be/ptv_vyA1KtY)
 
 How can I tell what is happening when my JavaScript is running?
 
