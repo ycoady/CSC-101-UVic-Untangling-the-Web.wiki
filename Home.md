@@ -140,3 +140,21 @@ Here we see how to download a compressed archive (as a "zip" file) from GitHub a
 How do I modify code downloaded as a "zip" file from GitHub?
 
 Workflow in our "Dev Environment": the editor (Atom in this case), a "repo" (code repository) unzipped from GitHub, and the subdirectories of code and images.  Note all changes are LOCAL unless you update the repo!
+
+###[Video 23: Sample Map of Things around Victoria! (Part 1 of Vic Example)]()
+
+How do I use JSON from an API like FourSquare to plot things on a map?
+
+This sample rejigs the example from GMaps to plot events and nightlife in Victoria, using the data returned from a service like FourSquare.  There are ways to improve it, but it is start! :)
+
+###[Video 24: Debugging map of things to do around Victoria! (Part 2 of Vic Example)] ()
+
+How do I debug errors in my JavaScript using Developer tools?
+
+It can be tricky to debug JavaScript for sure!  One way to go is to open "Developer Tools" and look at any errors that get reported.  Typically, you will be able to even see the the file and line number, which is a good place to start!
+
+###[Video 25: Using "Stack Overflow" to get advice on errors we encounter! (Part 3 of Vic Example)] ()
+
+What do I do if I can't figure out the error myself?
+
+WELL, this happens a lot, so we had better come up with some great strategies!  One thing to do is to use our Slack channels, just to connect to see if others might know what the problem is.  But the truth is there is an ENTIRE WORLD of programmers who have been sharing advice for a while now!  Check out Stack Overflow!
