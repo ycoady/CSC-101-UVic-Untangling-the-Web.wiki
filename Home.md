@@ -166,3 +166,9 @@ In JavaScript, you can send yourself little "alert messages" really easily to al
 What do I do if I can't figure out the error myself?
 
 WELL, this happens a lot, so we had better come up with some great strategies!  One thing to do is to use our Slack channels, just to connect to see if others might know what the problem is.  But the truth is there is an ENTIRE WORLD of programmers who have been sharing advice for a while now!  Check out Stack Overflow!
+
+###[Video 27: Retrieving and Understanding JSON!  (Part 5 of Victoria Map Example)] (https://youtu.be/pL4WGvLBUIE)
+
+How do I get data from a server?
+
+In a very simple example, you can query a server directly from your browser (or within JavaScript!) and get data back that is formatted in JSON (JaveScript Object Notation).  JSON formatters and verifiers are available for trying to understand data in that format!
