@@ -161,7 +161,7 @@ How can I tell what is happening when my JavaScript is running?
 In JavaScript, you can send yourself little "alert messages" really easily to allow you to see that is happening as your code is running!  In this example, we had one already in the function that was drawing the map, and here we add another *in* the for loop to report on event object!  It's not very informative yet, but we will get there! 
 
 
-###[Video 26: Using "Stack Overflow" to get advice on errors we encounter! (Part 4 of Victoria Map Example)] ()
+###[Video 26: Using "Stack Overflow" to get advice on errors we encounter! (Part 4 of Victoria Map Example)] (https://youtu.be/-bNTMMfsF1M)
 
 What do I do if I can't figure out the error myself?
 
