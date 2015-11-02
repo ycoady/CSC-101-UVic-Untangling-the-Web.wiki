@@ -172,3 +172,10 @@ WELL, this happens a lot, so we had better come up with some great strategies!  
 How do I get data from a server?
 
 In a very simple example, you can query a server directly from your browser (or within JavaScript!) and get data back that is formatted in JSON (JaveScript Object Notation).  JSON formatters and verifiers are available for trying to understand data in that format!
+
+
+###[Video 28: Getting a workspace for a Database using Nitrious.io] (https://youtu.be/bDH-mEiEAFs)
+
+How do I get started putting data into MongoDB?
+
+In this example, we look out using Nitrous.io for a backend running MongoDB and Node.js.  Specifically, this short video just illustrates the setup, where the data file is stored, and the script for a simple web server.
