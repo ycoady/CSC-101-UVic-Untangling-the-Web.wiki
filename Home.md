@@ -179,3 +179,10 @@ In a very simple example, you can query a server directly from your browser (or 
 How do I get started putting data into MongoDB?
 
 In this example, we look out using Nitrous.io for a backend running MongoDB and Node.js.  Specifically, this short video just illustrates the setup, where the data file is stored, and the script for a simple web server.
+
+
+###[Video 29: Plumbing!  Connecting Mongo and Node] (https://youtu.be/Z-tg8E8oH3o)
+
+How do I connect database search results on the sever with the client?
+
+This is ALL about good plumbing!  Here we look at an example of MongoDB and the "restaurants" data from NY, and query it using the Node.js driver magic.  We first find all the restaurants with a given zip code, then report those (as a big string!) on a webpage delivered to the client through the browser.
