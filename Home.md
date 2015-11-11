@@ -192,3 +192,9 @@ This is ALL about good plumbing!  Here we look at an example of MongoDB and the 
 How do I load the city's bike routes into a map?
 
 Luckily, the city is creating files that we can access and use in the apps you are thinking of building!  In this case we have a KML (Keyhole Markup Language) file of all the bike routes, which we can load into Google maps.  
+
+###[Video 31: Adding Markers: User Input through a Button!] (https://youtu.be/2AZBN9nTgqM)
+
+How do I introduce user input for placing markers?
+
+Users can interact with maps through a variety of ways---we've seen how the information shows up on the  bike routes when clicked.  Here we show how a simple button can be used to drop a (randomly placed) marker on a map as a first step!
