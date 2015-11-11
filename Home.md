@@ -198,3 +198,9 @@ Luckily, the city is creating files that we can access and use in the apps you a
 How do I introduce user input for placing markers?
 
 Users can interact with maps through a variety of ways---we've seen how the information shows up on the  bike routes when clicked.  Here we show how a simple button can be used to drop a (randomly placed) marker on a map as a first step!
+
+###[Video 32: Plotting Restaurants as Markers from Mocked up Data!] (https://youtu.be/okSWD4nhZU0)
+
+How do I connect a user input with a coordinate lookup?
+
+Here we show a very simple example, using mocked up data for restaurants that we will hook up to a service later!  The user can click on a restaurant name, and a marker will appear on the map.  The intention here is to show you how the "internal plumbing" works between functions!
