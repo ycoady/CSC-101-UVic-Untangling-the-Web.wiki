@@ -224,3 +224,9 @@ There is a lot of "what" in learning to code in terms of syntax and semantics, b
 What operations work with "strings"?
 
 Strings represent a special data type that consists of a sequence of characters delineated by quotes (either "" or '', depending on preference and nesting!).  That might sound a little dull, but you can do a LOT with data that is stored as a string!  Here we look at changing characters from lowercase to upper case, concatenating, and checking for equivalence.
+
+###[Video 36: Video 36: if (this) then {that}!] (https://youtu.be/3StjQg9bcvw)
+
+How do we make decisions in code?
+
+Determining if something is "true" or "false" allows us to control what happens in code!  Here we show some simple examples using strings and comparison operators.  Basically, if we want to select one of two options, we use if/else, but we can nest these statements for more options!
