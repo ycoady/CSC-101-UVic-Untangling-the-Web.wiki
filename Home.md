@@ -237,3 +237,9 @@ Determining if something is "true" or "false" allows us to control what happens 
 How do I access and modify objects in JavaScript?
 
 As we've seen so far, objects can be defined as a list of keys and values, where a value can be another list of keys and values!  Here we show a simple example of how to declare an object, access a value within the the object, and modify it's contents.
+
+###[Video 38: I demand Arrays!] (https://youtu.be/22aqeSaDTfA)
+
+How do I access and modify data in an array?
+
+Arrays allow us to store data, including objects, into a structure that can be indexed by an offset.  This is really handy because we can easily access one element of an array, or all elements of an array using a for loop!  Here we show a simple example of declaring an array, access it's elements with a for loop, and adding a new element to the end of the array.
