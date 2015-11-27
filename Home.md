@@ -44,6 +44,9 @@ What is the relationship between our collaborative environment in GitHub and oth
 
 Bringing together some of the tools we've seen so far: Nitrous is the tool we are using to get a free a Web Server, and GitHub is the tool we using to get get a free way to collaborate on our code base.  Nitrous allows you to sync up with code repositories controlled by Git!
 
+---
+#Using Analytics!
+
 ###[Video 8: Guts of A/B testing](https://youtu.be/MlDO7MSYEYI?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
 How does Google Analytics manage A/B testing for us?  
@@ -75,6 +78,9 @@ How can we bring together analyzing web traffic (Google Analytics) and comparing
 
 In A/B testing with Google Analytics (GA), the "original" gets an extra dose of GA code, in addition to the tracking code.  The variant just gets the tracking code.
 
+---
+#Merging and conflicts on GitHub!
+
 ###[Video 13: We are Merging!](https://youtu.be/CbFuezKKlDM?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
 How do changes get merged in collaborative coding environments?  
@@ -87,6 +93,8 @@ What is a "conflict"?
 
 Sometimes pull requests cannot be merged without intervention!  Here, the conflict comes as a result of an attempt to merge a change that is out of date with the current master branch!
 
+---
+#Setting up a server: getting MEAN with Node, Express and Mongo!
 
 ###[Video 15: Git on Nitrous Server](https://youtu.be/bO5RP_bcBug?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
@@ -114,6 +122,9 @@ How do we install a little more of the MEAN stack on our virtual container?
 
 Now that we have MongoDB, and Node.js, we need Express!  This video demonstrates installing Express from the command line of our virtual container on Nitrous.io.  This time npm is used!
 
+---
+#Data Visualization: charts and maps!
+
 
 ###[Video 19: Data, Maps, and Zip files](https://youtu.be/MKn94The28o?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
@@ -128,6 +139,9 @@ How do I put charts and graphs on my webpage?
 
 In this example, we use Chart.js with some JSON data to set up a simple bar chart.  This example is on our GitHub repo, and this video we show how to use an editor (Sublime in this case) and "git" to push some examples up to our repo!
 
+---
+#Development environment: how to play with code downloaded as a .zip file from GitHub!
+
 
 ###[Video 21: Development Environment (Part 1)](https://youtu.be/g5fQ5q2eITA?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
@@ -140,6 +154,9 @@ Here we see how to download a compressed archive (as a "zip" file) from GitHub a
 How do I modify code downloaded as a "zip" file from GitHub?
 
 Workflow in our "Dev Environment": the editor (Atom in this case), a "repo" (code repository) unzipped from GitHub, and the subdirectories of code and images.  Note all changes are LOCAL unless you update the repo!
+
+---
+#Creating and debugging a map for Victoria!
 
 ###[Video 23: Sample Map of Things around Victoria! (Part 1 of Victoria Map Example)](https://youtu.be/9TD2cGF8nmk?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
@@ -172,6 +189,9 @@ WELL, this happens a lot, so we had better come up with some great strategies!  
 How do I get data from a server?
 
 In a very simple example, you can query a server directly from your browser (or within JavaScript!) and get data back that is formatted in JSON (JaveScript Object Notation).  JSON formatters and verifiers are available for trying to understand data in that format!
+
+---
+#A little work on the back-end!
 
 
 ###[Video 28: Getting a workspace for a Database using Nitrious.io] (https://youtu.be/bDH-mEiEAFs)
