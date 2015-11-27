@@ -230,3 +230,10 @@ Strings represent a special data type that consists of a sequence of characters 
 How do we make decisions in code?
 
 Determining if something is "true" or "false" allows us to control what happens in code!  Here we show some simple examples using strings and comparison operators.  Basically, if we want to select one of two options, we use if/else, but we can nest these statements for more options!
+
+
+###[Video 37: Objects, keys and values] (https://youtu.be/zSe6yY6L0oI)
+
+How do I access and modify objects in JavaScript?
+
+As we've seen so far, objects can be defined as a list of keys and values, where a value can be another list of keys and values!  Here we show a simple example of how to declare an object, access a value within the the object, and modify it's contents.
