@@ -3,6 +3,9 @@
 ##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
+---
+#The Full-Stack!  Front-end, back-end, and the analytics in between!
+
 ###[Video 1: "hello world" in HTML?](https://youtu.be/I9lKUJxjKa8?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 What do we _really_ mean by "Hello World" these days?  
 
@@ -31,6 +34,9 @@ Google Analytics will allow us to monitor traffic coming to your webpage.  The t
 What does the 504 error mean?   
 
 Your container can shut down if it's not active!  If you see an Error 504,  that means it probably has stopped running.  You can go back to your dashboard and fire it up though!
+
+---
+#Working collaboratively: GitHub for sharing!
 
 ###[Video 6: Pull Request](https://youtu.be/PQPGU7dFnYY?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 
@@ -268,3 +274,8 @@ As we've seen so far, objects can be defined as a list of keys and values, where
 How do I access and modify data in an array?
 
 Arrays allow us to store data, including objects, into a structure that can be indexed by an offset.  This is really handy because we can easily access one element of an array, or all elements of an array using a for loop!  Here we show a simple example of declaring an array, access it's elements with a for loop, and adding a new element to the end of the array.
+
+###[Video 39: Functions, parameters and scope!](https://youtu.be/Sk-ss2U7sCQ)
+How do I declare a function and communicate with it?
+
+Functions allow you to break up your programs into reusable segments of code that can take in inputs and provide output!  The inputs are fed in through parameter lists, and output typically comes from a return statement.  Here we see a simple example that demonstrates the concept of scope within a function. 
