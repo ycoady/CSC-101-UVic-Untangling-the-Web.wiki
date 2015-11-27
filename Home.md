@@ -210,3 +210,10 @@ Here we show a very simple example, using mocked up data for restaurants that we
 How do I add to the "vibe counts" associated with events that are markers on a map?
 
 Clicking on map markers could be one way to increase the number of "good vibes" an event has.  Here we look at one way to do that, by adding "listeners" for clicks, and updating our local vibe counts accordingly.  Notice that is we will have to come back and fix the plumbing here, because we need the new counts to held on the server, so that everyone ELSE can see them!
+
+
+###[Video 34: Playing with Code!] (https://youtu.be/f6mKwSSaTJs)
+
+What is the most important thing to learn when coding?
+
+There is a lot of "what" in learning to code in terms of syntax and semantics, but the "how" is really critical too!  Incremental testing, playing with code, seeing what happens, getting it to run and BREAKING it is essential for success!  Here we show a little on how to get started coding using atom and a browser with developer tools.
