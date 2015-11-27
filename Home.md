@@ -211,6 +211,8 @@ How do I add to the "vibe counts" associated with events that are markers on a m
 
 Clicking on map markers could be one way to increase the number of "good vibes" an event has.  Here we look at one way to do that, by adding "listeners" for clicks, and updating our local vibe counts accordingly.  Notice that is we will have to come back and fix the plumbing here, because we need the new counts to held on the server, so that everyone ELSE can see them!
 
+---
+#Experimenting with JavaScript!
 
 ###[Video 34: Playing with Code!] (https://youtu.be/f6mKwSSaTJs)
 
