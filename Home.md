@@ -217,3 +217,10 @@ Clicking on map markers could be one way to increase the number of "good vibes" 
 What is the most important thing to learn when coding?
 
 There is a lot of "what" in learning to code in terms of syntax and semantics, but the "how" is really critical too!  Incremental testing, playing with code, seeing what happens, getting it to run and BREAKING it is essential for success!  Here we show a little on how to get started coding using atom and a browser with developer tools.
+
+
+###[Video 35: Strings as part of your Orchestra!] (https://youtu.be/FKwkDU44J38)
+
+What operations work with "strings"?
+
+Strings represent a special data type that consists of a sequence of characters delineated by quotes (either "" or '', depending on preference and nesting!).  That might sound a little dull, but you can do a LOT with data that is stored as a string!  Here we look at changing characters from lowercase to upper case, concatenating, and checking for equivalence.
