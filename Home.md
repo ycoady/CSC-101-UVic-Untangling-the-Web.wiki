@@ -187,6 +187,9 @@ How do I connect database search results on the sever with the client?
 
 This is ALL about good plumbing!  Here we look at an example of MongoDB and the "restaurants" data from NY, and query it using the Node.js driver magic.  We first find all the restaurants with a given zip code, then report those (as a big string!) on a webpage delivered to the client through the browser.
 
+---
+#Playing with Maps for your Apps!
+
 ###[Video 30: Plumbing with KML files!  Displaying on Google Maps] (https://youtu.be/i0TZogDRNSg)
 
 How do I load the city's bike routes into a map?
