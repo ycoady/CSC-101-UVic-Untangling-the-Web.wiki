@@ -225,7 +225,7 @@ What operations work with "strings"?
 
 Strings represent a special data type that consists of a sequence of characters delineated by quotes (either "" or '', depending on preference and nesting!).  That might sound a little dull, but you can do a LOT with data that is stored as a string!  Here we look at changing characters from lowercase to upper case, concatenating, and checking for equivalence.
 
-###[Video 36: Video 36: if (this) then {that}!] (https://youtu.be/3StjQg9bcvw)
+###[Video 36: if (this) then {that}!] (https://youtu.be/3StjQg9bcvw)
 
 How do we make decisions in code?
 
