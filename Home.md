@@ -279,3 +279,9 @@ Arrays allow us to store data, including objects, into a structure that can be i
 How do I declare a function and communicate with it?
 
 Functions allow you to break up your programs into reusable segments of code that can take in inputs and provide output!  The inputs are fed in through parameter lists, and output typically comes from a return statement.  Here we see a simple example that demonstrates the concept of scope within a function. 
+
+###[Video 40: Video 40: Handling Simple GET requests on the Back-End](https://youtu.be/Sj8MGZn-3do)
+
+How do I use Node and Express to handle GET Requests?
+
+Setting up a simple REST (Representational State Transfer) API to handle GET requests typically involves a callback function that sets up return value.  Here we see several simple examples where the back-end server is built using Node.js and Express.js on Nitrous.io.  
