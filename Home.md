@@ -298,6 +298,10 @@ Just as the previous example showed how to return JSON to GET requests, HTML and
 
 ###[Video 42: A Simple POST!](coming soon...)
 
+How does the client send data to the server from a simple webpage?
+
+The HTTP verb that sends to data to the server is POST.  Here we show a simple example of entering data into an HTML form and sending it back to the server.  The data is added to an array for temporary storage.  Note however that this is a little short of "full-stack" because the data is not persistent!  That is, it is not stored in a database or a file, so if the server needs to be restarted, it will be lost!
+
 ###[Video 43: Playing with Mongo](coming soon...)
 
 ###[Video 44: THE FULL-STACK!](coming soon...)
