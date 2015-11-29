@@ -288,3 +288,20 @@ Functions allow you to break up your programs into reusable segments of code tha
 How do I use Node and Express to handle GET Requests?
 
 Setting up a simple REST (Representational State Transfer) API to handle GET requests typically involves a callback function that sets up return value.  Here we see several simple examples where the back-end server is built using Node.js and Express.js on Nitrous.io.  
+
+
+###[Video 41: GET some HTML!](https://youtu.be/YS_IhF9yjfE)
+
+How does a server provide a simple webpage?
+
+Just as the previous example showed how to return JSON to GET requests, HTML and other content can also be returned!  Here we show a very simple example where a tiny webpage containing an HTML form is returned from our Nitrous server running Node and Express. 
+
+###[Video 42: A Simple POST!](coming soon...)
+
+###[Video 43: Playing with Mongo](coming soon...)
+
+###[Video 44: THE FULL-STACK!](coming soon...)
+
+###[Video 45: THE FULL-STACK! (again!)](coming soon...)
+
+
