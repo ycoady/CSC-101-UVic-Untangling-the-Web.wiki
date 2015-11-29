@@ -3,7 +3,7 @@
 ##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
-[Introduction to the Full-Stack!] (#The Full-Stack!  Front-end, back-end, and the analytics in between!)
+1. [[Introduction to the Full-Stack | #The Full-Stack!  Front-end, back-end, and the analytics in between!]]
 ---
 #The Full-Stack!  Front-end, back-end, and the analytics in between!
 
