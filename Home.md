@@ -297,7 +297,7 @@ How does a server provide a simple webpage?
 
 Just as the previous example showed how to return JSON to GET requests, HTML and other content can also be returned!  Here we show a very simple example where a tiny webpage containing an HTML form is returned from our Nitrous server running Node and Express. 
 
-###[Video 42: A Simple POST!](coming soon...)
+###[Video 42: A Simple POST!](https://youtu.be/Dlq-nXKgcdY)
 
 How does the client send data to the server from a simple webpage?
 
@@ -308,5 +308,4 @@ The HTTP verb that sends to data to the server is POST.  Here we show a simple e
 ###[Video 44: THE FULL-STACK!](coming soon...)
 
 ###[Video 45: THE FULL-STACK! (again!)](coming soon...)
-
 
