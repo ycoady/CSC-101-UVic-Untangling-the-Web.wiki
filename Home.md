@@ -3,6 +3,8 @@
 ##[Our playlist on YouTube!](https://www.youtube.com/playlist?list=PLP0MTopvRtxC3YkEeNuq1XUpuZvOamDH1)
 This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
+
+2. [Collaborative Tools](#working-collaboratively:-gitHub-for-sharing!)
 ---
 #The Full-Stack!  Front-end, back-end, and the analytics in between!
 
