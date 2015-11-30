@@ -4,7 +4,7 @@
 This list will continue to grow!  These short videos provide examples of using some of the tools that are actively used in agile practices and collaborative workflows in software development today! 
 
 
-2. [Collaborative Tools](#working-collaboratively:-gitHub-for-sharing!)
+2. [Collaborative Tools](#Working-collaboratively:-GitHub-for-sharing!)
 ---
 #The Full-Stack!  Front-end, back-end, and the analytics in between!
 
@@ -309,4 +309,3 @@ The HTTP verb that sends to data to the server is POST.  Here we show a simple e
 ###[Video 44: THE FULL-STACK!](coming soon...)
 
 ###[Video 45: THE FULL-STACK! (again!)](coming soon...)
-
