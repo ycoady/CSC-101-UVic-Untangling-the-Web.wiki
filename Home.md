@@ -312,6 +312,6 @@ Databases provide a slick and efficient means of performing common operations on
 
 How do I tie alllllll of this together, front-end and back-end?
 
-The code to serve up the front-end to a client and maintain the back-end on the server needs to be written with a lot of error checking and recovery in mind!  Stripping most of that away and throwing caution to the wind, here we look at a simple example based on our bike routes in Victoria.  Reports are kept in a Mongo database on the server, and shown on a Google Map.
+The code to serve up the front-end to a client and maintain the back-end on the server needs to be written with a lot of error checking and recovery in mind!   Putting most of that on hold for now and throwing caution to the wind, here we look at a simple example based on our bike routes in Victoria.  Reports are kept in a Mongo database on the server, and shown on a Google Map.
 
-###[Video 45: BEYOND THE FULL-STACK! :) ](coming soon...)
+###[Video 45: BEYOND THE FULL-STACK! :) (coming soon...)]()
